@@ -41,7 +41,7 @@ ul, ol { padding-left: 0; list-style: none; }
 
 /* nav */
 nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.93); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: .5rem 2rem; min-height: 3.8rem; flex-wrap: wrap; }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: .5rem 2rem; min-height: 3.8rem; flex-wrap: wrap; padding: .4rem 0; }
 .brand img { height: 46px; width: auto; }
 nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1.5rem; }
 nav ul a { color: var(--ink); text-decoration: none; font-size: 1.08rem; background: linear-gradient(var(--gold), var(--gold)) 0 100% / 0 2px no-repeat; transition: background-size .25s; padding-bottom: 2px; }
@@ -77,10 +77,21 @@ h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.15; font-weight: 700;
 .btn.ghost { background: #fff; color: var(--navy); border: 1px solid #c9d1e2; }
 .btn.ghost:hover { background: var(--tint); box-shadow: 0 8px 20px rgba(11,34,87,.1); }
 
+.announce { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.6rem; padding: .4rem 1.2rem .4rem .45rem; border-radius: 999px; background: #fff; border: 1px solid #c9e3ea; color: var(--navy); font-weight: 700; text-decoration: none; box-shadow: 0 6px 18px rgba(14,127,151,.12); transition: transform .2s ease-out, box-shadow .2s ease-out; }
+.announce b { padding: .1rem .7rem; border-radius: 999px; background: var(--teal); color: #fff; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
+.announce:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(14,127,151,.2); }
+.si-title { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.3; text-align: center; color: var(--navy); font-weight: 700; text-wrap: balance; margin: 0 0 .5rem; }
+.partner { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; }
+.partner a { display: grid; place-items: center; width: 260px; height: 180px; background: #fff; border-radius: 18px; border: 1px solid var(--rule); box-shadow: 0 1px 2px rgba(11,34,87,.06), 0 12px 30px rgba(11,34,87,.1); transition: transform .25s ease-out; }
+.partner a:hover { transform: translateY(-4px); }
+.partner img { width: 200px; height: auto; }
+.partner b { margin-top: 1rem; font-size: 1.4rem; color: var(--navy); }
+.partner small { color: var(--teal); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .9rem; }
+
 /* entrance + scroll reveal (CSS only; browsers without scroll timelines just show content) */
 @keyframes up { from { opacity: 0; transform: translateY(18px); filter: blur(4px); } }
-.hero .logos, .hero .acr, .hero h1, .hero .chips, .hero .ctas, .stats { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
-.hero .acr { animation-delay: .1s; } .hero h1 { animation-delay: .2s; } .hero .chips { animation-delay: .32s; } .hero .ctas { animation-delay: .44s; } .stats { animation-delay: .56s; }
+.hero .logos, .hero .acr, .hero h1, .hero .chips, .hero .ctas, .hero .announce, .stats { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+.hero .acr { animation-delay: .1s; } .hero h1 { animation-delay: .2s; } .hero .chips { animation-delay: .32s; } .hero .ctas { animation-delay: .44s; } .hero .announce { animation-delay: .5s; } .stats { animation-delay: .56s; }
 @supports (animation-timeline: view()) {
   main h2, main h3, main .eyebrow, .narrow > p, .ticks li, .numbered li, .pills, .track, .tl, .feat, .facts li, .step, .awards li, .patrons li, .roles li, .people li, .dates li, .fee, .note {
     animation: up linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
@@ -272,6 +283,7 @@ h2, h3, .roles b { text-wrap: balance; }
     <ul>
       <li><a href="#papers">Call for Papers</a></li>
       <li><a href="#submission">Submission</a></li>
+      <li><a href="#special-issue">Special Issue</a></li>
       <li><a href="#about">About</a></li>
       <!-- <li><a href="#programme">Programme</a></li> -->
       <li><a href="#committee">Committee</a></li>
@@ -299,6 +311,7 @@ h2, h3, .roles b { text-wrap: balance; }
       <a class="btn" href="#papers">Call for Papers</a>
       <a class="btn ghost" href="#registration">Registration</a>
     </div>
+    <a class="announce" href="#special-issue"><b>New</b>WSEAS Special Issue approved · View details</a>
   </div>
 </header>
 
@@ -321,6 +334,7 @@ h2, h3, .roles b { text-wrap: balance; }
         <p>ICAIACI–2027 invites researchers, academicians, industry professionals, research scholars, and students to submit original and innovative research contributions related to Artificial Intelligence, Computational Intelligence, and emerging intelligent technologies.</p>
         <p>Prospective authors are invited to submit papers addressing theoretical developments, experimental studies, innovative applications, emerging technologies, and interdisciplinary solutions relevant to the conference tracks.</p>
         <p><a class="btn" href="https://cmt3.research.microsoft.com/ICAIACI2027" target="_blank" rel="noopener">Submit your paper via CMT</a> <a class="btn ghost" href="assets/icaiaci-cfp.webp" download>Download the Call for Papers</a></p>
+        <p class="note"><b>New publication opportunity:</b> A WSEAS Special Issue in WSEAS Transactions on Computer Research has been approved by the WSEAS Technical Committee. It is an independent journal opportunity, separate from conference paper submission. <a href="#special-issue">View the Special Issue</a>.</p>
        </div>
         <a class="poster" href="assets/icaiaci-cfp.webp" target="_blank" rel="noopener"><img src="assets/icaiaci-cfp.webp" alt="ICAIACI–2027 Call for Papers poster" width="1024" height="1536" loading="lazy"></a>
       </div>
@@ -411,7 +425,44 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="about">
+  <section id="special-issue">
+    <div class="wrap narrow">
+      <p class="eyebrow">New publication opportunity</p>
+      <h2>Special Issue Opportunities</h2>
+      <h3 class="center">WSEAS Special Issue</h3>
+      <p class="si-title">Artificial Intelligence and Advanced Computational Intelligence: Emerging Technologies, Intelligent Systems and Sustainable Applications</p>
+      <p>We are pleased to announce that the Technical Committee of the World Scientific and Engineering Academy and Society (WSEAS) has approved this Special Issue.</p>
+      <ul class="facts">
+        <li><b>WSEAS Transactions on Computer Research</b><span>Journal</span></li>
+        <li><b>Dr. M. Sujaritha</b><span>Special Issue Organizer · Dean – Research &amp; Development, Yenepoya Institute of Technology, Karnataka, India</span></li>
+        <li><b>WSEAS Technical Committee</b><span>Special Issue approved by</span></li>
+      </ul>
+
+      <h3>About the Special Issue</h3>
+      <p>This Special Issue aims to provide an international platform for disseminating high-quality, original research contributions in Artificial Intelligence and Advanced Computational Intelligence.</p>
+      <p>Topics of interest include:</p>
+      <ul class="tags">
+        <li>Artificial Intelligence and Machine Learning</li><li>Deep Learning and Neural Networks</li><li>Natural Language Processing and Language Technologies</li><li>Computer Vision and Image Processing</li><li>Data Science and Big Data Analytics</li><li>Computational Intelligence and Evolutionary Algorithms</li><li>Robotics and Intelligent Systems</li><li>Human–Computer Interaction</li><li>IoT, Smart Systems and Edge Computing</li><li>AI for Sustainable Development and Smart Cities</li><li>Emerging Trends and Applications</li>
+      </ul>
+
+      <h3>Submission Information</h3>
+      <p>Researchers, academicians, scientists, engineers and industry professionals are invited to explore this publication opportunity and submit their original research contributions in accordance with the journal's submission guidelines.</p>
+      <p><a class="btn" href="https://wseas.com/journals/Special-Issue.php?id=106" target="_blank" rel="noopener">View Special Issue and Submission Details</a></p>
+
+      <h3>Important Information for Authors</h3>
+      <ul class="ticks one">
+        <li>Manuscripts must be original and meet the journal's publication and quality requirements.</li>
+        <li>The Special Issue follows the journal's independent editorial and peer-review procedures.</li>
+        <li>The Special Issue Organizer will not participate in the review process.</li>
+        <li>International diversity is required. Papers from the same country cannot be included together, and country representation is subject to the journal's publication policies.</li>
+        <li>No special publication fees or discounts are offered for Special Issue submissions.</li>
+        <li>All submissions are subject to the journal's editorial evaluation and final acceptance.</li>
+      </ul>
+      <p class="note"><b>Note:</b> This WSEAS Special Issue is an independent journal publication opportunity. It is not an official publication track, proceedings volume, or conference-linked Special Issue of ICAIACI–2027. Submission to this Special Issue is separate from conference paper submission and registration.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
     <div class="wrap">
       <p class="eyebrow">Welcome</p>
       <h2>Welcome to ICAIACI–2027</h2>
@@ -438,7 +489,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section class="alt">
+  <section>
     <div class="wrap">
       <p class="eyebrow">Overview</p>
       <h2>About the Conference</h2>
@@ -465,7 +516,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="programme" class="alt" hidden><!-- temporarily hidden; remove `hidden` to restore -->
+  <section id="programme" hidden><!-- temporarily hidden; remove `hidden` to restore -->
     <div class="wrap narrow">
       <p class="eyebrow">Schedule</p>
       <h2>Technical Programme</h2>
@@ -505,7 +556,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="sessions">
+  <section class="alt" id="sessions">
     <div class="wrap">
       <p class="eyebrow">Beyond the papers</p>
       <h2>Special Sessions</h2>
@@ -538,7 +589,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="committee" class="alt">
+  <section id="committee">
     <div class="wrap">
       <p class="eyebrow">People</p>
       <h2>Committee</h2>
@@ -597,7 +648,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="dates">
+  <section class="alt" id="dates">
     <div class="wrap narrow">
       <p class="eyebrow">Mark your calendar</p>
       <h2>Important Dates</h2>
@@ -618,7 +669,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="registration" class="alt">
+  <section id="registration">
     <div class="wrap narrow">
       <p class="eyebrow">Join us</p>
       <h2>Registration Fee</h2>
@@ -650,7 +701,7 @@ h2, h3, .roles b { text-wrap: balance; }
     </div>
   </section>
 
-  <section id="host">
+  <section class="alt" id="host">
     <div class="wrap">
       <p class="eyebrow">The host</p>
       <h2>About Yenepoya Institute of Technology</h2>
@@ -689,6 +740,18 @@ h2, h3, .roles b { text-wrap: balance; }
           <li>Build professional and academic networks.</li>
           <li>Gain exposure to innovative solutions addressing societal and industrial challenges.</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="media-partner">
+    <div class="wrap">
+      <p class="eyebrow">Promotion</p>
+      <h2>Our Media Partner</h2>
+      <div class="partner">
+        <a href="https://www.conferencealert.com" target="_blank" rel="noopener"><img src="assets/conference-alert-logo.png" alt="Conference Alert" width="238" height="184" loading="lazy"></a>
+        <b>Conference Alert</b>
+        <small>Promotional Media Partner</small>
       </div>
     </div>
   </section>
