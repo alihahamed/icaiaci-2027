@@ -41,7 +41,7 @@ ul, ol { padding-left: 0; list-style: none; }
 
 /* nav */
 nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.93); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: .5rem 2rem; min-height: 3.8rem; flex-wrap: wrap; padding: .4rem 0; }
+nav .wrap { display: flex; align-items: center; justify-content: center; gap: .3rem 2rem; min-height: 3.8rem; flex-wrap: wrap; padding: .4rem 0; }
 .brand img { height: 46px; width: auto; }
 nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1.5rem; }
 nav ul a { color: var(--ink); text-decoration: none; font-size: 1.08rem; background: linear-gradient(var(--gold), var(--gold)) 0 100% / 0 2px no-repeat; transition: background-size .25s; padding-bottom: 2px; }
@@ -281,14 +281,15 @@ h2, h3, .roles b { text-wrap: balance; }
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/yit-logo.svg" alt="Yenepoya Institute of Technology" width="236" height="54"></a>
     <ul>
+      <li><a href="#top">Home</a></li>
       <li><a href="#papers">Call for Papers</a></li>
-      <li><a href="#submission">Submission</a></li>
-      <li><a href="#special-issue">Special Issue</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#submission">Submission Guidelines</a></li>
+      <li><a href="#publications">Publications &amp; Indexing</a></li>
+      <li><a href="#registration">Registration</a></li>
+      <li><a href="#dates">Important Dates</a></li>
+      <!-- <li><a href="#about">About</a></li> -->
       <!-- <li><a href="#programme">Programme</a></li> -->
       <li><a href="#committee">Committee</a></li>
-      <li><a href="#dates">Dates</a></li>
-      <li><a href="#registration">Registration</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -311,7 +312,7 @@ h2, h3, .roles b { text-wrap: balance; }
       <a class="btn" href="#papers">Call for Papers</a>
       <a class="btn ghost" href="#registration">Registration</a>
     </div>
-    <a class="announce" href="#special-issue"><b>New</b>WSEAS Special Issue approved · View details</a>
+    <a class="announce" href="#publications"><b>New</b>WSEAS Special Issue approved · View details</a>
   </div>
 </header>
 
@@ -334,7 +335,7 @@ h2, h3, .roles b { text-wrap: balance; }
         <p>ICAIACI–2027 invites researchers, academicians, industry professionals, research scholars, and students to submit original and innovative research contributions related to Artificial Intelligence, Computational Intelligence, and emerging intelligent technologies.</p>
         <p>Prospective authors are invited to submit papers addressing theoretical developments, experimental studies, innovative applications, emerging technologies, and interdisciplinary solutions relevant to the conference tracks.</p>
         <p><a class="btn" href="https://cmt3.research.microsoft.com/ICAIACI2027" target="_blank" rel="noopener">Submit your paper via CMT</a> <a class="btn ghost" href="assets/icaiaci-cfp.webp" download>Download the Call for Papers</a></p>
-        <p class="note"><b>New publication opportunity:</b> A WSEAS Special Issue in WSEAS Transactions on Computer Research has been approved by the WSEAS Technical Committee. It is an independent journal opportunity, separate from conference paper submission. <a href="#special-issue">View the Special Issue</a>.</p>
+        <p class="note"><b>New publication opportunity:</b> A WSEAS Special Issue in WSEAS Transactions on Computer Research has been approved by the WSEAS Technical Committee. It is an independent journal opportunity, separate from conference paper submission. <a href="#publications">View the Special Issue</a>.</p>
        </div>
         <a class="poster" href="assets/icaiaci-cfp.webp" target="_blank" rel="noopener"><img src="assets/icaiaci-cfp.webp" alt="ICAIACI–2027 Call for Papers poster" width="1024" height="1536" loading="lazy"></a>
       </div>
@@ -400,35 +401,33 @@ h2, h3, .roles b { text-wrap: balance; }
           </ul>
         </div>
       </div>
-      <h3>Publication Opportunities</h3>
-      <p>Following the paper presentation at the conference, selected extended versions of high-quality papers will be considered for submission to the following Springer Nature journals:</p>
-      <ol class="journals">
-        <li>International Journal of Machine Learning and Cybernetics</li>
-        <li>Discover Computing</li>
-        <li>Discover Artificial Intelligence</li>
-        <li>Discover Internet of Things</li>
-        <li>Scientific Reports</li>
-        <li>Neural Networks</li>
-        <li>Machine Learning</li>
-      </ol>
-      <p>The conference Publication Committee will facilitate the manuscript submission process for the selected extended papers.</p>
-      <div class="note">
-      <b>Please note:</b>
-      <ul class="ticks one">
-        <li>Publication in the above journals is subject to the respective journal's scope, editorial policies, peer-review process, and final acceptance.</li>
-        <li>Journal publication charges, including Article Processing Charges (APCs), wherever applicable, will be borne separately by the authors.</li>
-        <li>Any subsequent manuscript revisions, responses to reviewer comments, and publication-related charges will be the responsibility of the respective authors.</li>
-        <li>The Publication Committee will provide assistance with the submission process; however, acceptance and publication of the manuscripts cannot be guaranteed.</li>
-      </ul>
+      <h3 id="templates">Paper Templates</h3>
+      <p>Prepare your paper using the template for your publication track.</p>
+      <div class="steps">
+        <div class="step">
+          <h3>1. IEEE Template</h3>
+          <p>Official IEEE conference paper templates in MS Word and LaTeX.</p>
+          <ul class="links">
+            <li><a href="https://www.ieee.org/conferences/publishing/templates.html" target="_blank" rel="noopener">IEEE conference templates (Word / LaTeX)</a></li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3>2. Elsevier Template</h3>
+          <p>Elsevier Procedia Computer Science template in MS Word and LaTeX.</p>
+          <ul class="links">
+            <li><a href="assets/templates/ICAIACI-2027-Elsevier-Procedia-Word-Template.docx" download>MS Word template (.docx)</a></li>
+            <li><a href="assets/templates/ICAIACI-2027-Elsevier-Procedia-LaTeX-Template.zip" download>LaTeX template (.zip)</a></li>
+          </ul>
+        </div>
       </div>
       <p class="note"><b>Acknowledgement:</b> The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
     </div>
   </section>
 
-  <section id="special-issue">
+  <section id="publications">
     <div class="wrap narrow">
-      <p class="eyebrow">New publication opportunity</p>
-      <h2>Special Issue Opportunities</h2>
+      <p class="eyebrow">Publication pathways</p>
+      <h2>Publications &amp; Indexing</h2>
       <h3 class="center">WSEAS Special Issue</h3>
       <p class="si-title">Artificial Intelligence and Advanced Computational Intelligence: Emerging Technologies, Intelligent Systems and Sustainable Applications</p>
       <p>We are pleased to announce that the Technical Committee of the World Scientific and Engineering Academy and Society (WSEAS) has approved this Special Issue.</p>
@@ -459,6 +458,28 @@ h2, h3, .roles b { text-wrap: balance; }
         <li>All submissions are subject to the journal's editorial evaluation and final acceptance.</li>
       </ul>
       <p class="note"><b>Note:</b> This WSEAS Special Issue is an independent journal publication opportunity. It is not an official publication track, proceedings volume, or conference-linked Special Issue of ICAIACI–2027. Submission to this Special Issue is separate from conference paper submission and registration.</p>
+
+      <h3>Springer Nature Journals</h3>
+      <p>Following the paper presentation at the conference, selected extended versions of high-quality papers will be considered for submission to the following Springer Nature journals:</p>
+      <ol class="journals">
+        <li>International Journal of Machine Learning and Cybernetics</li>
+        <li>Discover Computing</li>
+        <li>Discover Artificial Intelligence</li>
+        <li>Discover Internet of Things</li>
+        <li>Scientific Reports</li>
+        <li>Neural Networks</li>
+        <li>Machine Learning</li>
+      </ol>
+      <p>The conference Publication Committee will facilitate the manuscript submission process for the selected extended papers.</p>
+      <div class="note">
+      <b>Please note:</b>
+      <ul class="ticks one">
+        <li>Publication in the above journals is subject to the respective journal's scope, editorial policies, peer-review process, and final acceptance.</li>
+        <li>Journal publication charges, including Article Processing Charges (APCs), wherever applicable, will be borne separately by the authors.</li>
+        <li>Any subsequent manuscript revisions, responses to reviewer comments, and publication-related charges will be the responsibility of the respective authors.</li>
+        <li>The Publication Committee will provide assistance with the submission process; however, acceptance and publication of the manuscripts cannot be guaranteed.</li>
+      </ul>
+      </div>
     </div>
   </section>
 
@@ -672,32 +693,37 @@ h2, h3, .roles b { text-wrap: balance; }
   <section id="registration">
     <div class="wrap narrow">
       <p class="eyebrow">Join us</p>
-      <h2>Registration Fee</h2>
+      <h2>Registration Fees</h2>
       <div class="fee">
         <table>
-          <thead><tr><th scope="col">Category</th><th scope="col">Indian Participants</th><th scope="col">International Participants</th></tr></thead>
+          <thead><tr><th scope="col">Category</th><th scope="col">Author Registration</th><th scope="col">Attendee Registration</th></tr></thead>
           <tbody>
-            <tr><td>UG / PG Students</td><td class="money">₹2,000</td><td class="money">USD 75</td></tr>
-            <tr><td>Research Scholars</td><td class="money">₹3,000</td><td class="money">USD 100</td></tr>
-            <tr><td>Faculty / Academicians</td><td class="money">₹4,000</td><td class="money">USD 150</td></tr>
-            <tr><td>Industry Professionals</td><td class="money">₹5,000</td><td class="money">USD 200</td></tr>
-            <tr><td>Attendee Only (No Paper Presentation)</td><td class="money">₹1,000</td><td class="money">USD 50</td></tr>
+            <tr><td>UG / PG Students</td><td class="money">₹6,500</td><td class="money">₹1,500</td></tr>
+            <tr><td>Research Scholars</td><td class="money">₹7,500</td><td class="money">₹1,500</td></tr>
+            <tr><td>Faculty</td><td class="money">₹8,500</td><td class="money">₹1,500</td></tr>
+            <tr><td>Industry Participants</td><td class="money">₹10,000</td><td class="money">₹1,500</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note"><b>Registration Fee:</b> The registration fee is subject to revision depending on the publication options and charges finalized by the respective publishers. Any changes will be communicated on the official conference website after formal confirmation from the publishers.</p>
 
-      <h3>Registration Guidelines</h3>
+      <h3>Author Registration Includes</h3>
       <ul class="ticks one">
-        <li>At least one author of each accepted paper must complete registration and present the paper at the conference.</li>
-        <li>Each registration covers one paper, subject to the conference registration policy.</li>
-        <li>Additional paper registration, if permitted, will be charged separately.</li>
-        <li>Registration includes participation in the technical sessions and a conference certificate. Meals and conference materials will be provided as specified by the organizers.</li>
-        <li>Selected papers will be considered for publication through the applicable publication route, subject to peer-review outcomes, publisher approval, quality requirements, and the relevant publication terms.</li>
-        <li>IEEE Xplore® publication and Springer proceedings publication are not guaranteed unless formally approved and confirmed by the respective publisher.</li>
-        <li>Registration fees are non-refundable, subject to the conference's published cancellation policy.</li>
+        <li>Conference participation.</li>
+        <li>Presentation of one accepted paper.</li>
+        <li>Consideration for the conference proceedings publication pathway, subject to peer review, editorial approval and publisher requirements.</li>
+        <li>Conference certificate.</li>
       </ul>
-      <p class="note"><b>Publication Note:</b> The conference is exploring publication opportunities with reputed Scopus-indexed journals and other recognized academic publishers. Publication details will be announced on the official conference website upon formal confirmation from the respective publishers. Publication charges, if applicable, will be communicated separately and collected only after confirmation of acceptance by the respective publishers.</p>
+
+      <h3>Important Notes</h3>
+      <ul class="ticks one">
+        <li>At least one author must register for each accepted paper.</li>
+        <li>Registration covers one paper of up to 10 pages, subject to the final publisher agreement.</li>
+        <li>Additional paper charges, if applicable, will be announced separately.</li>
+        <li>Conference proceedings publication is subject to final publisher approval.</li>
+        <li>Extended journal publication opportunities through WSEAS and MDPI are independent of conference proceedings.</li>
+        <li>Journal publication fees, if applicable, are separate.</li>
+      </ul>
+      <p class="note"><b>Note:</b> The registration fee does not guarantee publication or Scopus indexing of an individual paper.</p>
     </div>
   </section>
 
